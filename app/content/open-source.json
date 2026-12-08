@@ -69,7 +69,7 @@
   },
   {
     "repo": "grafana/grafana-prometheus-datasource",
-    "logo": "grafana",
+    "logo": "prometheus",
     "number": 430,
     "url": "https://github.com/grafana/grafana-prometheus-datasource/pull/430",
     "title": "Pick the exact match when you press Enter in the query builder",
@@ -97,7 +97,7 @@
   },
   {
     "repo": "grafana/grafana-prometheus-datasource",
-    "logo": "grafana",
+    "logo": "prometheus",
     "number": 418,
     "url": "https://github.com/grafana/grafana-prometheus-datasource/pull/418",
     "title": "Fix config editor crash when exemplar destinations aren't a list",
@@ -110,7 +110,7 @@
   },
   {
     "repo": "grafana/grafana-prometheus-datasource",
-    "logo": "grafana",
+    "logo": "prometheus",
     "number": 417,
     "url": "https://github.com/grafana/grafana-prometheus-datasource/pull/417",
     "title": "Fix query editor crash when the cache overlap window is a number",
