@@ -13,7 +13,7 @@ export default function Experience() {
       eyebrow="Experience"
       title="Where I've worked"
       count={profile.experience.length}
-      subtitle="From client websites to observability at global scale."
+      subtitle="From campus projects to observability at global scale at Twilio."
     >
       <ol className="border-t border-white/10">
         {profile.experience.map((job, i) => {

@@ -26,10 +26,7 @@ export default function VisitorStats() {
 
   return (
     <span>
-      {total.toLocaleString()} visits, counted by{" "}
-      <a href="https://countjar.vercel.app" target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:text-white/70 hover:underline">
-        CountJar
-      </a>
+      {total.toLocaleString()} {total === 1 ? "visit" : "visits"}
     </span>
   );
 }

@@ -8,9 +8,9 @@ const ease = [0.16, 1, 0.3, 1];
 
 const stats = [
   { value: 3, suffix: "+", label: "Years of experience" },
-  { value: 50, suffix: "+", label: "Projects shipped" },
-  { value: 5, suffix: "", label: "Hackathon wins" },
-  { value: 5, suffix: "★", label: "Fiverr rating" },
+  { value: 5, suffix: "+", label: "Production systems" },
+  { value: 10, suffix: "+", label: "Hackathon wins" },
+  { value: 5, suffix: "★", label: "Rated by clients" },
 ];
 
 function Counter({ value, suffix, label, index }) {
@@ -60,8 +60,10 @@ export default function About() {
             I&apos;m a Software Development Engineer at <span className="italic text-orange-400">Twilio</span>, building
             observability systems for distributed architectures that power global communications.{" "}
             <span className="text-white/40">
-              Three years in, I work across the whole stack — React and Next.js frontends, Python and Go services,
-              ML &amp; LLM systems, and the AWS, Docker and Kubernetes infrastructure underneath.
+              Day to day, I work across the Grafana LGTM stack (Loki, Grafana, Tempo, Mimir) and Datadog, write
+              services in Python and Go, and run them on AWS with Docker, Kubernetes and Terraform, shipped through
+              Buildkite CI and Argo CD. I&apos;ve also worked with GCP and BigQuery, and bring a background in
+              full-stack web development and AI &amp; LLM systems.
             </span>
           </motion.p>
 

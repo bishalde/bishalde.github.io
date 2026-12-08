@@ -17,6 +17,34 @@ const nav = [
   { href: "/#contact", label: "Contact" },
 ];
 
+const HEART_PATH =
+  "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z";
+
+function Heart3D() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      role="img"
+      aria-label="love"
+      className="h-[15px] w-[15px] [filter:drop-shadow(0_1px_1.5px_rgba(127,29,29,0.9))_drop-shadow(0_0_4px_rgba(239,68,68,0.45))]"
+    >
+      <defs>
+        <radialGradient id="heart3d-fill" cx="35%" cy="30%" r="75%">
+          <stop offset="0" stopColor="#fca5a5" />
+          <stop offset="0.35" stopColor="#ef4444" />
+          <stop offset="1" stopColor="#7f1d1d" />
+        </radialGradient>
+        <radialGradient id="heart3d-shine" cx="30%" cy="25%" r="25%">
+          <stop offset="0" stopColor="#fff" stopOpacity="0.85" />
+          <stop offset="1" stopColor="#fff" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      <path fill="url(#heart3d-fill)" d={HEART_PATH} />
+      <path fill="url(#heart3d-shine)" d={HEART_PATH} />
+    </svg>
+  );
+}
+
 function Column({ title, children }) {
   return (
     <div>
@@ -57,16 +85,16 @@ export default function Footer() {
         <div className="grid grid-cols-2 gap-10 py-14 md:grid-cols-4">
           <Column title="Availability">
             <p className="text-base font-medium italic text-white sm:text-lg">
-              Open to{" "}
+              Available for new{" "}
               <span className="whitespace-nowrap">
-                freelance
+                projects
                 <span className="relative ml-2 inline-flex h-2 w-2 align-middle">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-60" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
                 </span>
               </span>
             </p>
-            <p className="mt-2 text-sm text-white/50">Bengaluru, India · IST</p>
+            <p className="mt-2 text-sm text-white/50">Bengaluru, India · IST (UTC+5:30)</p>
           </Column>
 
           <Column title="Menu">
@@ -122,9 +150,21 @@ export default function Footer() {
         </p>
 
         <div className="flex flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row sm:justify-between">
-          <span>&copy; {new Date().getFullYear()} Bishal De. All rights reserved.</span>
+          <span>&copy; {new Date().getFullYear()} Bishal De</span>
           <VisitorStats />
-          <span>Designed &amp; built by Bishal</span>
+          <span className="inline-flex items-center gap-1">
+            Designed &amp; built with
+            <Heart3D />
+            by
+            <a
+              href="https://www.linkedin.com/in/bishalde/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-signature ml-0.5 text-[17px] leading-none text-white transition-colors hover:text-red-400"
+            >
+              Bishal
+            </a>
+          </span>
         </div>
       </div>
     </footer>

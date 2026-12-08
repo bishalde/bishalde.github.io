@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono, Inter, Inter_Tight, DM_Sans } from "next/font/google";
+import { Geist, Geist_Mono, Inter, Inter_Tight, DM_Sans, Dancing_Script } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
@@ -32,6 +32,13 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
   display: "swap",
   weight: ["400", "500", "600"],
+});
+
+const signature = Dancing_Script({
+  variable: "--font-signature",
+  subsets: ["latin"],
+  display: "swap",
+  weight: "700",
 });
 
 const SITE_URL = "https://bishalde.vercel.app";
@@ -154,10 +161,15 @@ export default function RootLayout({ children }) {
         ],
         knowsLanguage: ["English", "Hindi", "Bengali", "Japanese"],
         award: [
+          "Nokia Teamwork Award 2025",
+          "Nokia Engineers' Day Idea Award 2024 (Fearless)",
+          "Nokia Innovation Day 2024, AI/ML Data Hackathon – 1st place",
+          "STPI Fintech Hackathon Chennai 2026 – 4th place",
           "M2P Hackathon – 1st place",
           "Bajaj Finserv Appathon – 1st place",
+          "Standard Chartered Hackathon – 2nd place",
           "Synapse Hackathon – 2nd place",
-          "SRMJEE Merit Scholarship",
+          "SRMJEE Full-Tuition Merit Scholarship (All India Rank 137)",
         ],
         sameAs: [
           "https://github.com/bishalde",
@@ -194,7 +206,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} ${interTight.variable} ${dmSans.variable} antialiased bg-background text-foreground`}
+        className={`${geistSans.variable} ${geistMono.variable} ${inter.variable} ${interTight.variable} ${dmSans.variable} ${signature.variable} antialiased bg-background text-foreground`}
       >
         <ScrollProgress />
         <Navbar />

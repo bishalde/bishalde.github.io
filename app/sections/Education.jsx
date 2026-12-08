@@ -23,7 +23,21 @@ export default function Education() {
               <h3 className="text-2xl font-medium leading-tight tracking-[-0.03em] text-white sm:text-3xl lg:text-4xl">
                 {ed.degree}
               </h3>
-              <p className="mt-3 text-sm text-muted-foreground">{ed.school}</p>
+              <p className="mt-3 text-sm text-muted-foreground">
+                {ed.link ? (
+                  <a
+                    href={ed.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline-offset-4 decoration-orange-400/60 transition-colors hover:text-orange-400 hover:underline"
+                  >
+                    {ed.school}
+                    <span className="ml-1.5 text-orange-400">↗</span>
+                  </a>
+                ) : (
+                  ed.school
+                )}
+              </p>
             </div>
             {ed.details && (
               <p className="text-4xl font-bold italic tracking-[-0.05em] text-orange-400 sm:text-5xl lg:text-right">

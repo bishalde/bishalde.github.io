@@ -19,7 +19,7 @@ export default function OpenSource() {
       eyebrow="Open Source"
       title="Contributions"
       count={contributions.length}
-      subtitle="Merged fixes in Grafana, ClickHouse and the observability tools I use every day."
+      subtitle="Giving back to the open source community behind my everyday stack."
     >
       <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-stretch">
         <ul className="grid gap-4 sm:grid-cols-3">

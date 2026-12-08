@@ -27,7 +27,7 @@ export default function CTA() {
               </span>
             </motion.h2>
             <p className="mt-8 max-w-md text-muted-foreground">
-              Open to freelance, full-time and collaboration opportunities.
+              Need an extra pair of hands on your stack? I take on freelance work and side collaborations.
             </p>
           </div>
 
