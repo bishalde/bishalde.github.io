@@ -48,7 +48,26 @@ export default function About() {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <Section id="about" eyebrow="About Me" title="Engineer, Builder, Tinkerer">
+    <Section
+      id="about"
+      eyebrow="About Me"
+      title={
+        <>
+          Engineer <span className="font-normal text-white/40">by trade,</span>{" "}
+          <span className="bg-gradient-to-br from-amber-300 via-orange-500 to-red-600 bg-clip-text pr-3 -mr-2 font-bold italic text-transparent">
+            builder
+          </span>{" "}
+          <span className="font-normal text-white/40">by habit,</span>{" "}
+          <span
+            style={{ fontFamily: "var(--font-signature), cursive" }}
+            className="text-[1.15em] font-normal tracking-normal text-white"
+          >
+            tinkerer
+          </span>{" "}
+          <span className="font-normal text-white/40">at heart.</span>
+        </>
+      }
+    >
       <div ref={ref} className="grid gap-16 lg:grid-cols-[1.4fr_1fr] lg:gap-24">
         <div>
           <motion.p
@@ -57,7 +76,10 @@ export default function About() {
             transition={{ duration: 0.8, ease }}
             className="text-2xl font-medium leading-[1.3] tracking-[-0.02em] text-white sm:text-3xl lg:text-[2.35rem]"
           >
-            I&apos;m a Software Development Engineer at <span className="italic text-orange-400">Twilio</span>, building
+            <span style={{ fontFamily: "var(--font-signature), cursive" }} className="text-[1.2em] tracking-normal text-orange-400">
+              Ahoy!
+            </span>{" "}
+            👋 I&apos;m an SDE-1 at <span className="bg-gradient-to-br from-amber-300 via-orange-500 to-red-600 bg-clip-text pr-1.5 font-bold italic text-transparent">Twilio</span>, building
             observability systems for distributed architectures that power global communications.{" "}
             <span className="text-white/40">
               Day to day, I work across the Grafana LGTM stack (Loki, Grafana, Tempo, Mimir) and Datadog, write
