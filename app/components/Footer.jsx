@@ -17,6 +17,15 @@ const nav = [
   { href: "/#contact", label: "Contact" },
 ];
 
+// Pages are prerendered at build time, so this is the date of the last deploy.
+const BUILT_AT = new Date();
+const LAST_UPDATED = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+  timeZone: "Asia/Kolkata",
+}).format(BUILT_AT);
+
 const HEART_PATH =
   "M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z";
 
@@ -143,15 +152,18 @@ export default function Footer() {
         {/* Giant wordmark, fitted to the container and fading out */}
         <p
           aria-hidden="true"
-          className="footer-wordmark select-none whitespace-nowrap pb-4 text-center font-display text-[20.5vw] font-bold leading-[0.9] tracking-[-0.07em] xl:text-[16.5rem]"
+          style={{ fontFamily: "var(--font-signature), cursive" }}
+          className="footer-wordmark select-none whitespace-nowrap pb-6 pt-4 text-center text-[20.5vw] leading-[1.05] tracking-normal xl:text-[16.5rem]"
         >
-          Bishal <span className="italic">De</span>
-          <span className="text-orange-500/60">.</span>
+          Bishal De
         </p>
 
         <div className="flex flex-col gap-2 border-t border-white/10 py-6 text-xs text-white/40 sm:flex-row sm:justify-between">
-          <span>&copy; {new Date().getFullYear()} Bishal De</span>
-          <VisitorStats />
+          <span>&copy; {BUILT_AT.getFullYear()} Bishal De</span>
+          <span>
+            <VisitorStats separator=" · " />
+            Last updated {LAST_UPDATED}
+          </span>
           <span className="inline-flex items-center gap-1">
             Designed &amp; built with
             <Heart3D />
