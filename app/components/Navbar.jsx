@@ -39,8 +39,13 @@ export default function Navbar() {
       >
         <nav className="mx-auto max-w-7xl px-6 sm:px-8 flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="font-display text-2xl font-bold tracking-tight text-foreground transition-opacity hover:opacity-80">
-            BISHAL<span className="text-orange-400">.</span>DE
+          <Link
+            href="/"
+            style={{ fontFamily: "var(--font-signature), cursive" }}
+            className="text-[28px] leading-none text-foreground transition-opacity hover:opacity-80"
+          >
+            Bishal{" "}
+            <span className="bg-gradient-to-br from-amber-300 via-orange-500 to-red-600 bg-clip-text pr-1 text-transparent">De</span>
           </Link>
 
           {/* Desktop Nav Links */}

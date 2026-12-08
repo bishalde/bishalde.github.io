@@ -21,15 +21,17 @@ export const profile = {
   education: [
     {
       school:
-        "SRM Institute of Science & Technology, Chennai, IND",
+        "SRM Institute of Science & Technology, Potheri, Kattankulathur, Chennai, IND 603203",
+      link: "https://www.srmist.edu.in/",
       degree:
-        "B.Tech in Computer Science & Engineering with specialization in AI & ML",
+        "Bachelor of Technology in Computer Science & Engineering, specialising in Artificial Intelligence & Machine Learning",
       period: "Sep 2021 – July 2025",
       details: "CGPA 9.76",
     },
     {
       school:
-        "Bhavan’s Kesari Devi Kanoria Vidya Mandir, Renukoot, IND",
+        "Bhavan’s Kesari Devi Kanoria Vidya Mandir, Renukoot, Sonebhadra, IND 231217",
+      link: "https://www.adityabirlaschools.co.in/schools/kdkvm-renukoot-up/",
       degree: "Class 10th & 12th",
       period: "May 2019 & July 2021",
       details: "97% & 95.4%",
@@ -114,18 +116,58 @@ export const profile = {
   ],
   achievements: [
     {
+      title: "Nokia Teamwork Award",
+      period: "Apr 2025",
+      badge: "Teamwork",
+      details:
+        "Recognised for advancing CI Cockpit with ML-powered intelligent failure analysis, and delivering a high-impact demo to senior leadership on a tight timeline.",
+    },
+    {
+      title: "Nokia Engineers' Day Idea Award",
+      period: "Nov 2024",
+      badge: "Fearless",
+      details:
+        "Recognised as \"Fearless\" under Nokia's Everyday Excellence programme for the Registers team's PI3 2024 Engineers' Day idea.",
+    },
+    {
+      title: "Nokia AI/ML Data Hackathon",
+      period: "Nov 2024",
+      rank: "1st",
+      details:
+        "Won Nokia's Innovation Day with team TheBots: an on-prem AI assistant that chats with PDFs, spreadsheets, URLs, videos and images using open-source LLMs, RAG and AI agents, keeping private data in-house.",
+      link: "https://www.linkedin.com/posts/bishalde_innovationday2024-hackathonwinner-opensource-ugcPost-7268643926650085378-ALXf/",
+    },
+    {
+      title: "STPI Fintech Hackathon, Chennai",
+      period: "Jan 2026",
+      rank: "4th",
+      details:
+        "Built PayTrue, a personal finance app that turns bank SMS into tracked transactions, suggests budgets, manages expenses and fixed deposits, and rewards users with redeemable coins.",
+      link: "https://github.com/bishalde/PayTrue",
+    },
+    {
       title: "M2P Hackathon",
       period: "Jan 2023",
       rank: "1st",
       details:
-        "Fine-tuned an ML model and performed web scraping to improve data accuracy and relevance for business use cases.",
+        "24-hour hackathon: scraped 1,000+ Bajaj Finserv Health articles and fine-tuned an NLP model to auto-generate FAQ questions and answers from them.",
+      link: "https://github.com/bishalde/hackstreet",
     },
     {
       title: "Bajaj Finserv Appathon",
       period: "Feb 2024",
       rank: "1st",
       details:
-        "Built an AI-powered assistant (LLAMA‑2) to query uploaded finance documents and general finance questions.",
+        "Built FinWise, a Flutter finance app with a LLaMA-2 AI advisor that answers questions on uploaded finance documents, plus spending analytics, a stock analyser and biometric login.",
+      link: "https://github.com/bishalde/FinWise",
+    },
+    {
+      title: "Standard Chartered Hackathon",
+      period: "Mar 2024",
+      rank: "2nd",
+      details:
+        "Built Authentify, one place to streamline your KYC: a conversational, multilingual assistant powered by GPT and Gemini that guides users through verification in real time over WebSockets.",
+      link: "https://github.com/bishalde/Authentify",
     },
     {
       title: "Synapse Hackathon",
@@ -196,17 +238,17 @@ export const profile = {
   ],
   scholarships: [
     {
-      title: "SRMJEE Merit Scholarship",
-      details: "SRMJEE Rank 137, awarded 100% tuition fee waiver.",
+      title: "Full-Tuition Merit Scholarship",
+      details: "All India Rank 137 in SRMJEE, awarded a 100% tuition fee waiver.",
     },
     {
-      title: "Merit Recognition",
-      details: "10 CGPA in 1st, 4th & 8th semesters.",
+      title: "SRM Merit Recognition",
+      details: "Three perfect-10 semesters (1st, 4th & 8th) on the way to a 9.76 overall CGPA.",
     },
     {
-      title: "10th & 12th School Topper",
+      title: "KDKVM 10th & 12th School Topper",
       details:
-        "Top position with 97% & 95.4%; recognition from LIC, Amar Ujala, and Hindalco Industries.",
+        "School topper twice, with 97% in Class 10 and 95.4% in Class 12. Recognised by LIC, Amar Ujala and Hindalco Industries.",
     },
   ],
   languages: [
@@ -229,7 +271,7 @@ export const profile = {
     {
       title: "DevOps & Observability",
       description:
-        "Cloud infra on AWS, Docker/K8s, Terraform, metrics/traces/logs with Prometheus/Grafana/Datadog.",
+        "Cloud infra on AWS, Docker/K8s, Terraform, metrics/traces/logs with Prometheus/Grafana/Datadog/ClickHouse.",
     },
   ],
 };

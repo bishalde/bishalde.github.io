@@ -53,8 +53,10 @@ export default function Contact() {
           className="flex flex-col justify-between gap-12"
         >
           <p className="text-3xl font-medium leading-[1.15] tracking-[-0.03em] text-white sm:text-4xl">
-            Got a product to ship, a system to scale, or an AI idea to prototype?{" "}
-            <span className="italic text-orange-400">Let&apos;s make it real.</span>
+            Got a product to ship 🚀, a system to scale 📈, or an AI idea to test 🤖?{" "}
+            <span className="italic text-orange-400">
+              Let&apos;s build <span className="whitespace-nowrap">it. <span className="not-italic">🛠️</span></span>
+            </span>
           </p>
 
           <dl className="divide-y divide-white/10 border-y border-white/10">

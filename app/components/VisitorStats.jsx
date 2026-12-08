@@ -6,7 +6,8 @@ import { useEffect, useState } from "react";
 // counters need no token, so the browser calls CountJar directly.
 const COUNTER = "https://countjar.vercel.app/api/v2/bishalde/portfoliovisits";
 
-export default function VisitorStats() {
+// `separator` is shown after the count, and only when there is a count to show.
+export default function VisitorStats({ separator = null }) {
   const [total, setTotal] = useState(null);
 
   useEffect(() => {
@@ -26,10 +27,8 @@ export default function VisitorStats() {
 
   return (
     <span>
-      {total.toLocaleString()} visits, counted by{" "}
-      <a href="https://countjar.vercel.app" target="_blank" rel="noopener noreferrer" className="underline-offset-2 hover:text-white/70 hover:underline">
-        CountJar
-      </a>
+      {total.toLocaleString()} {total === 1 ? "visit" : "visits"}
+      {separator}
     </span>
   );
 }

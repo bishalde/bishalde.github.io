@@ -198,7 +198,7 @@ export default function Hero() {
             <p className="mt-0.5 text-sm font-medium italic text-white">
               Open to{" "}
               <span className="whitespace-nowrap">
-                freelance
+                Build
                 <span className="relative ml-2 inline-flex h-2 w-2 align-middle">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-60" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />

@@ -71,6 +71,10 @@ body {
   font-family: var(--font-heading), var(--font-sans), ui-sans-serif;
 }
 
+.font-signature {
+  font-family: var(--font-signature), cursive;
+}
+
 /* Hero: notched "About Me" tab */
 .about-tab {
   border-bottom-right-radius: 2.25rem;
@@ -98,13 +102,12 @@ body {
 
 /* Footer: wordmark that fades into the page */
 .footer-wordmark {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.02) 95%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  /* Glitch: white letters with a red / amber split, fading out towards the bottom */
+  color: #b8b8b8;
+  text-shadow: -0.023em 0 rgba(239, 68, 68, 0.7), 0.023em 0 rgba(251, 191, 36, 0.7);
+  -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 30%, transparent 100%);
 }
-.footer-wordmark span { -webkit-text-fill-color: currentColor; }
-.footer-wordmark span.italic { -webkit-text-fill-color: transparent; }
 
 /* Contact: underlined editorial inputs */
 .line-input {
@@ -123,23 +126,6 @@ body {
 }
 .line-input::placeholder { color: rgba(255, 255, 255, 0.25); }
 .line-input:focus { border-bottom-color: var(--primary); }
-
-/* Skills: slow two-way logo marquee + tiles */
-.marquee-slow { animation: marqueeHalf 45s linear infinite; }
-.marquee-slow-reverse { animation: marqueeHalf 45s linear infinite reverse; }
-.marquee-slow:hover, .marquee-slow-reverse:hover { animation-play-state: paused; }
-@keyframes marqueeHalf {
-  to { transform: translateX(-50%); }
-}
-
-.tech-tile {
-  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s, background-color 0.3s;
-}
-.tech-tile:hover {
-  transform: translateY(-4px);
-  border-color: color-mix(in srgb, var(--c) 45%, transparent);
-  background-color: #181818;
-}
 
 /* Hero: infinite marquee for the active stack row */
 .marquee { animation: marquee 12s linear infinite; }
