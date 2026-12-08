@@ -6,7 +6,7 @@ import contributions from "../content/open-source.json";
 export const metadata = {
   title: "Open Source Contributions",
   description:
-    "Merged open source pull requests by Bishal De to Grafana projects, with a plain-English summary of what each one fixes.",
+    "Merged open source pull requests by Bishal De to Grafana and ClickHouse projects, with a plain-English summary of what each one fixes.",
   alternates: { canonical: "/open-source" },
 };
 
@@ -39,7 +39,7 @@ export default function OpenSourcePage() {
             </h1>
           </div>
           <p className="max-w-sm text-base leading-relaxed text-muted-foreground lg:pb-2 lg:text-right">
-            Bug fixes I&apos;ve landed across {repos.length} Grafana repositories, explained without the jargon.
+            Fixes I&apos;ve landed across {repos.length} Grafana and ClickHouse repositories, explained without the jargon.
           </p>
         </div>
 
