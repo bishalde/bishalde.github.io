@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Arrow from "../components/Arrow";
 import contributions from "../content/open-source.json";
-import PRList from "./PRList";
+import PRTimeline from "./PRTimeline";
 
 export const metadata = {
   title: "Open Source Contributions",
@@ -34,7 +34,7 @@ export default function OpenSourcePage() {
           </p>
         </div>
 
-        <PRList prs={prs} />
+        <PRTimeline prs={prs} />
 
         <p className="mt-10 text-sm text-white/50">
           More in progress on{" "}
