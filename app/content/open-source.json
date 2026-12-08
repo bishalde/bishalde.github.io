@@ -1,7 +1,103 @@
 [
   {
-    "repo": "grafana/grafana-prometheus-datasource",
+    "repo": "grafana/gcx",
     "logo": "grafana",
+    "number": 1777,
+    "url": "https://github.com/grafana/gcx/pull/1777",
+    "title": "Build kg diagnose PromQL safely with promql-builder",
+    "merged": "2026-12-07",
+    "summary": "gcx is Grafana's command-line tool. Its kg diagnose command pasted service names and filters straight into PromQL queries, so a name with a quote in it produced a broken query. The queries are now built with Grafana's promql-builder library, which escapes every value correctly.",
+    "tags": [
+      "Go",
+      "PromQL",
+      "CLI"
+    ]
+  },
+  {
+    "repo": "grafana/grafana",
+    "logo": "grafana",
+    "number": 137661,
+    "url": "https://github.com/grafana/grafana/pull/137661",
+    "title": "Make State timeline tooltips match the box you hover",
+    "merged": "2026-12-03",
+    "summary": "With \"merge equal values\" turned off, the State timeline panel drew each row as its own box, but the tooltip still merged them, so a one-hour box could say it lasted two hours. The tooltip now follows the same rule as the drawing, and it also respects the data's end-time column.",
+    "tags": [
+      "React",
+      "TypeScript"
+    ]
+  },
+  {
+    "repo": "grafana/terraform-provider-grafana",
+    "logo": "terraform",
+    "number": 3083,
+    "url": "https://github.com/grafana/terraform-provider-grafana/pull/3083",
+    "title": "Fix \"inconsistent result after apply\" on v2 dashboards",
+    "merged": "2026-11-17",
+    "summary": "Grafana stamps every saved dashboard with who changed it and when. Terraform saw those stamps as unexpected changes, so every update to a v2 dashboard failed. The provider now leaves those two annotations out of its state, and repeated updates apply cleanly.",
+    "tags": [
+      "Go",
+      "Terraform"
+    ]
+  },
+  {
+    "repo": "grafana/grafana-cloudwatch-datasource",
+    "logo": "aws",
+    "number": 712,
+    "url": "https://github.com/grafana/grafana-cloudwatch-datasource/pull/712",
+    "title": "Remove the cross-account querying feature toggle",
+    "merged": "2026-11-17",
+    "summary": "Cross-account CloudWatch querying has been on for every Grafana version the plugin supports, but the code still carried the old toggle and the legacy log group picker. I removed both from the Go backend and the React frontend, about 600 lines, and added end-to-end tests.",
+    "tags": [
+      "Go",
+      "React",
+      "TypeScript",
+      "AWS"
+    ]
+  },
+  {
+    "repo": "grafana/grafana-cloudwatch-datasource",
+    "logo": "aws",
+    "number": 701,
+    "url": "https://github.com/grafana/grafana-cloudwatch-datasource/pull/701",
+    "title": "Say when the Assume Role ARN is required",
+    "merged": "2026-11-17",
+    "summary": "The CloudWatch setup docs called the Assume Role ARN optional for everyone, which contradicted the authentication docs. They now say it's required for the Grafana Assume Role provider and optional for the others.",
+    "tags": [
+      "Docs",
+      "AWS"
+    ]
+  },
+  {
+    "repo": "grafana/grafana-prometheus-datasource",
+    "logo": "prometheus",
+    "number": 430,
+    "url": "https://github.com/grafana/grafana-prometheus-datasource/pull/430",
+    "title": "Pick the exact match when you press Enter in the query builder",
+    "merged": "2026-11-17",
+    "summary": "Typing \"up\" in the Prometheus query builder and pressing Enter picked \"up_time\", because options were sorted alphabetically. An exact match now always comes first, for metrics, label names and label values. Covered by a new end-to-end test.",
+    "tags": [
+      "React",
+      "TypeScript"
+    ]
+  },
+  {
+    "repo": "ClickHouse/mcp-clickhouse",
+    "logo": "clickhouse",
+    "number": 260,
+    "url": "https://github.com/ClickHouse/mcp-clickhouse/pull/260",
+    "title": "Block two destructive queries the safety guard missed",
+    "merged": "2026-11-16",
+    "summary": "ClickHouse's MCP server only allows destructive SQL when you opt in, but OPTIMIZE ... DEDUPLICATE and ALTER TABLE ... MODIFY TTL slipped through and could delete most of a table's rows. Both are now blocked unless you allow drops, and harmless TTL statements still work.",
+    "tags": [
+      "Python",
+      "MCP",
+      "AI",
+      "SQL"
+    ]
+  },
+  {
+    "repo": "grafana/grafana-prometheus-datasource",
+    "logo": "prometheus",
     "number": 418,
     "url": "https://github.com/grafana/grafana-prometheus-datasource/pull/418",
     "title": "Fix config editor crash when exemplar destinations aren't a list",
@@ -14,7 +110,7 @@
   },
   {
     "repo": "grafana/grafana-prometheus-datasource",
-    "logo": "grafana",
+    "logo": "prometheus",
     "number": 417,
     "url": "https://github.com/grafana/grafana-prometheus-datasource/pull/417",
     "title": "Fix query editor crash when the cache overlap window is a number",

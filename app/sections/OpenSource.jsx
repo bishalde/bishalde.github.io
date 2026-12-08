@@ -9,16 +9,17 @@ import contributions from "../content/open-source.json";
 const ease = [0.16, 1, 0.3, 1];
 
 export default function OpenSource() {
-  const prs = contributions;
-  const repos = [...new Set(prs.map((p) => p.repo))];
+  // The homepage shows the latest six; /open-source lists them all.
+  const prs = contributions.slice(0, 6);
+  const repos = [...new Set(contributions.map((p) => p.repo))];
 
   return (
     <Section
       id="open-source"
       eyebrow="Open Source"
       title="Contributions"
-      count={prs.length}
-      subtitle="Merged fixes in the Grafana ecosystem, the observability tools I use every day."
+      count={contributions.length}
+      subtitle="Merged fixes in Grafana, ClickHouse and the observability tools I use every day."
     >
       <div className="grid gap-4 lg:grid-cols-[1fr_auto] lg:items-stretch">
         <ul className="grid gap-4 sm:grid-cols-3">
