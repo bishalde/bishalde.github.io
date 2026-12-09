@@ -1,5 +1,18 @@
 [
   {
+    "repo": "open-telemetry/opentelemetry-python",
+    "logo": "opentelemetry",
+    "number": 5954,
+    "url": "https://github.com/open-telemetry/opentelemetry-python/pull/5954",
+    "title": "Don't crash on an invalid OTEL_METRICS_EXEMPLAR_FILTER",
+    "merged": "2026-12-08",
+    "summary": "The OpenTelemetry Python SDK raised an error and refused to start a MeterProvider if OTEL_METRICS_EXEMPLAR_FILTER held a value it did not recognise, even one with a stray space or different capitalisation. The setting is now read case-insensitively and ignores surrounding whitespace, and an unknown value logs a warning and falls back to the default instead of crashing.",
+    "tags": [
+      "Python",
+      "OpenTelemetry"
+    ]
+  },
+  {
     "repo": "grafana/gcx",
     "logo": "grafana",
     "number": 1777,
